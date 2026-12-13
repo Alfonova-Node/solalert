@@ -1,0 +1,15 @@
+[Unit]
+Description=SolAlert Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/solalert
+EnvironmentFile=/opt/solalert/.env
+ExecStart=/opt/solalert/.venv/bin/python run.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
