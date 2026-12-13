@@ -20,6 +20,11 @@ Built for the SATWORK bounty **SW-1003 (Develop a Telegram Token Alert Bot)**.
 - **Lightweight** - one process, SQLite storage, long polling (no webhook,
   no external queue, no database server)
 
+## Bounty criteria coverage
+
+See [`docs/CRITERIA.md`](docs/CRITERIA.md) for a requirement-by-requirement map to the
+code and tests.
+
 ## Commands
 
 ```

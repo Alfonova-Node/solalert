@@ -1,0 +1,10 @@
+services:
+  solalert:
+    build: .
+    env_file: .env
+    volumes:
+      - solalert-data:/data
+    restart: unless-stopped
+
+volumes:
+  solalert-data:
